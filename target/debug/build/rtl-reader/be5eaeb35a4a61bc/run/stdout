@@ -1,0 +1,7 @@
+cargo:rerun-if-changed=app.rc
+cargo:rerun-if-changed=app.ico
+cargo:rerun-if-changed=app.manifest
+Microsoft (R) Windows (R) Resource Compiler Version 10.0.10011.16384
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+cargo:rustc-link-arg-bins=D:\programming\New folder\target\debug\build\rtl-reader/be5eaeb35a4a61bc\out\app.lib
